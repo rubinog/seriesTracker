@@ -17,7 +17,7 @@ export default function Library() {
           <button key={s} onClick={() => setTab(s)}
             className={`flex-1 whitespace-nowrap rounded-xl px-1 py-2 text-xs font-semibold transition-all ${
               tab === s ? 'bg-accent text-white shadow-sm shadow-accent/20' : 'text-muted'}`}>
-            {statusLabel[s]} <span className="opacity-70">{shows.filter(x => x.status === s).length}</span>
+            {statusLabel[s]}
           </button>
         ))}
       </div>
